@@ -17,9 +17,9 @@ DevOps and Automation enthusiast with a passion for bridging the gap between dev
 
 ## I'm Currently Working On
 
-Currently learning the Core Concepts of Devops related to Scripting, Containerization, Cloud and Infrastructure Automation .
+Currently I am an intern, working on the Core Concepts of DevOps related to Scripting, Containerization, Cloud and Infrastructure Automation .
 
-**[90DaysOfDevops Challenge](https://github.com/Sushil1234567/90DaysOfDevOps/tree/master/2026)**
+**Working As a DevOps Intern@[Elevate Labs](https://elevatelabs.biz/)**
 
 
 
@@ -32,7 +32,8 @@ Currently learning the Core Concepts of Devops related to Scripting, Containeriz
 - **Infrastructure as Code:** Terraform  
 - **CI/CD Pipelines:** Jenkins, GitHub Actions
 - **Version Control:** Git & GitHub
-- **Programming Languages:** Java SE, Python
+- **Programming Languages:** Java SE, Python(basic scripting)
+- **Observability:** Prometheus, Grafana
 
 ---
 
