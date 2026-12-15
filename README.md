@@ -1,6 +1,6 @@
 
 
-<h1 align="center">Hello 👋, I'm Sushil Nayak </h1>
+<h1 align="center">Hello 👋, I'm Sushil</h1>
 <h3 align="center"> Aspiring DevOps Engineer </h3>
 <p align="center"><i>From QA Tester to DevOps Engineer — enabling scalable and efficient cloud automation</i></p>
 
